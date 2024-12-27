@@ -1,5 +1,5 @@
 # Frequently Asked Questions:
-* ## ⏳ why are the updates on spigotmc.ru may they arrive with a delay?
+* ## ⏳ Why are the updates on spigotmc.ru may they arrive with a delay?
   The moderators of this site check plugins for viruses and code copying, therefore we will have to wait for the end of this check.
 * ## 🚨 I found a problem, what should I do?
   You should not send a bad review about the plugin, write to RuBukkit or GitHub about the problem so that we can solve it.
