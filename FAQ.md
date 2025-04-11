@@ -3,6 +3,8 @@
   The moderators of this site check plugins for viruses and code copying, therefore we will have to wait for the end of this check.
 * ## 🚨 I found a problem, what should I do?
   You should not send a bad review about the plugin, write to RuBukkit or GitHub about the problem so that we can solve it.
+* ## 🔩 What are the stable versions of the plugin?
+  It is recommended to use the latest versions of the plugin, as they have changes with the optimization of the plugin. Currently stable versions: 1.3.2-A, 1.2.2-RELEASE.It is recommended to use the latest versions of the plugin, as they have changes with the optimization of the plugin. Currently stable versions: 1.3.2-A, 1.2.2-RELEASE.
 * ## ❗ I found a bug on versions 1.7.1-1.7.10, what should I do?
   Due to the fact that servers based on 1.7.10 have a problem with a single action, there may be such problems. Write about this issue on RuBukkit or GitHub so that I can answer whether this is my problem or not.
 * ## 📞 Which versions of supported plugins have been tested for ChristmasGifts?
