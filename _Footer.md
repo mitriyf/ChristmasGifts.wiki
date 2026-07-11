@@ -1,2 +1,1 @@
-Вам сюда:
-https://github.com/mitriyf/ChristmasGifts/wiki/FAQ
+FAQ: https://github.com/mitriyf/ChristmasGifts/wiki/FAQ
